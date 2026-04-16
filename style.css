@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Times New Roman, serif;
+    font-size: 14pt;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #1a3a5c;
+    color: #fff;
+    padding: 24px 40px;
+}
+
+header h1 {
+    font-size: 22pt;
+    margin-bottom: 6px;
+}
+
+header .subtitle {
+    font-size: 11pt;
+    opacity: 0.8;
+}
+
+main {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+section {
+    background: #fff;
+    border: 1px solid #d0d0d0;
+    padding: 24px;
+}
+
+h2 {
+    font-size: 16pt;
+    color: #1a3a5c;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #1a3a5c;
+    padding-bottom: 8px;
+}
+
+.form-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 11pt;
+    color: #555;
+}
+
+.form-group input {
+    border: 1px solid #bbb;
+    padding: 7px 10px;
+    font-size: 13pt;
+    font-family: inherit;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #1a3a5c;
+}
+
+button#add-btn {
+    grid-column: 1 / -1;
+    background: #1a3a5c;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 13pt;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+button#add-btn:hover {
+    background: #255080;
+}
+
+.stats {
+    font-size: 11pt;
+    color: #555;
+    margin-bottom: 14px;
+}
+
+.empty-msg {
+    color: #999;
+    font-style: italic;
+    font-size: 12pt;
+}
+
+.consult-item {
+    border: 1px solid #ddd;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background: #fafafa;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.consult-info p {
+    font-size: 12pt;
+    margin-bottom: 3px;
+}
+
+.consult-info .client {
+    font-weight: bold;
+    font-size: 13pt;
+}
+
+.consult-info .topic {
+    color: #1a3a5c;
+}
+
+.consult-info .meta {
+    color: #777;
+    font-size: 11pt;
+}
+
+.status-badge {
+    font-size: 10pt;
+    padding: 3px 10px;
+    border: 1px solid;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.status-scheduled {
+    color: #856404;
+    border-color: #856404;
+    background: #fff8e1;
+}
+
+.status-completed {
+    color: #155724;
+    border-color: #155724;
+    background: #d4edda;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 10pt;
+    color: #888;
+    margin-top: 20px;
+}

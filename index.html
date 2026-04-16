@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учёт консультаций</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Учёт консультаций</h1>
+        <p class="subtitle">Информационная система учёта консультаций специалистов</p>
+    </header>
+
+    <main>
+        <section id="add-consultation">
+            <h2>Новая консультация</h2>
+            <div class="form-block">
+                <div class="form-group">
+                    <label for="client-name">ФИО клиента</label>
+                    <input type="text" id="client-name" placeholder="Иванов Иван Иванович">
+                </div>
+                <div class="form-group">
+                    <label for="specialist">Специалист</label>
+                    <input type="text" id="specialist" placeholder="Петров Пётр Петрович">
+                </div>
+                <div class="form-group">
+                    <label for="topic">Тема консультации</label>
+                    <input type="text" id="topic" placeholder="Юридическая консультация">
+                </div>
+                <div class="form-group">
+                    <label for="consult-date">Дата</label>
+                    <input type="date" id="consult-date">
+                </div>
+                <button id="add-btn">Добавить консультацию</button>
+            </div>
+        </section>
+
+        <section id="consultations-list">
+            <h2>Список консультаций</h2>
+            <div class="stats">
+                <span>Всего записей: <strong id="total-count">0</strong></span>
+            </div>
+            <div id="list-container">
+                <p class="empty-msg">Консультации пока не добавлены.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Дисциплина: Разработка web-приложений на языке JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
